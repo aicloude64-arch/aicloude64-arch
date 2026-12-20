@@ -1,5 +1,12 @@
 <div align="center">
 
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:6A00F5,100:00D4FF&height=230&section=header&text=ASHU%20REX&fontSize=75&fontColor=ffffff&animation=fadeIn&fontAlignY=40"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=800&color=9D50FF&center=true&vCenter=true&width=600&lines=HEY%2C+I'M+ASHU+REX;WELCOME+TO+MY+DIGITAL+WORLD;BUILDING+THE+FUTURE+WITH+CODE;DREAM+%E2%80%A2+CREATE+%E2%80%A2+INNOVATE"/>
+
+</div>
+<div align="center">
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:6A00F5,100:00D4FF&height=200&section=header&text=ASHU%20REX&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=8A2BE2&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub!;Developer+%7C+Creator;Building+Something+Amazing;Learning+Every+Day"/>
